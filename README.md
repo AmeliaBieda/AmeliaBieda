@@ -17,10 +17,6 @@ I'm wrapping up my **MSc in Applied Mathematics**, where I enjoy turning mathema
 ### 📫 Connect with me
 Feel free to reach out on [LinkedIn](linkedin.com/in/amelia-bieda-7a243124a).
 
-<p align="center">
-  <img src="cat.gif" width="220" alt="Coding cat" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AmeliaBieda/AmeliaBieda/main/cat.gif" width="110" alt="Coding cat" />
+<p align="left">
+  <img src="cat.gif" width="180" alt="Coding cat" />
 </p>
