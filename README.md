@@ -14,7 +14,7 @@ I'm wrapping up my **MSc in Applied Mathematics**. I work primarily in **Python*
   End-to-end NLP and machine learning classification pipeline for detecting fake news articles, covering text preprocessing, feature extraction, and model evaluation.
 
 ### Connect with me
-Feel free to reach out on [LinkedIn](linkedin.com/in/amelia-bieda-7a243124a) or at ameliabieda888@gmail.com.
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/amelia-bieda-7a243124a/) or at ameliabieda888@gmail.com.
 
 <p align="left">
   <img src="cat.gif" width="180" alt="Coding cat" />
